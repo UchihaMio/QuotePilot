@@ -1,0 +1,17 @@
+WATTLE QUAY PAPER CO.    |    Internal purchase request    |    Fictional exercise
+RFQ-002   /   05 October 2026   /   SKU WQ-27, Moon Garden pop-up birthday card
+
+The planning team expects demand for 15,600 sets through the next review.
+Target closing stock is 2,400 sets. We have 4,800 sellable sets and 1,200
+confirmed inbound ahead of the campaign. Approval covers exactly 12,000
+additional sets, with one supplier and one delivery. No overbuy.
+
+Each sellable set must contain one printed pop-up card to artwork WQ-27
+and one matching envelope. Delivery must reach our Melbourne warehouse
+by 20 November 2026 inclusive, in time for the retailer's promotion.
+We need an explicit commitment for the entire quantity. Dispatch dates
+or transit estimates alone are insufficient.
+
+Internal only: AUD 10,000 maximum, ex GST, including all mandatory fees
+and delivery to the warehouse. Do not share inventory or budget externally.
+Select the lowest complete compliant cost. Show all ties.

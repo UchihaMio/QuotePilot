@@ -1,0 +1,15 @@
+{
+  "id": "RFQ-002",
+  "simulation": true,
+  "product": "WQ-27 Moon Garden pop-up birthday card with matching envelope",
+  "quantity": 12000,
+  "budgetMinor": 1000000,
+  "currency": "AUD",
+  "terms": "Delivered to Melbourne warehouse, ex GST",
+  "quantityPolicy": "exact",
+  "singleSupplier": true,
+  "unit": "set",
+  "requiredArrivalDate": "2026-11-20",
+  "singleDelivery": true,
+  "matchingEnvelopeRequired": true
+}

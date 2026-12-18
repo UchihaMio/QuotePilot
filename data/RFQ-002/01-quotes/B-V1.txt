@@ -1,0 +1,19 @@
+From: Paper Kite Studio (Supplier B) <orders@paper.example>
+To: Wattle Quay Paper <buying@wattlequay.example>
+Date: 6 Oct 2026
+Subject: [RFQ-002] B-V1 | Moon Garden cartons
+
+Jamie,
+
+Our price is AUD 19.44 per pack of 24 sellable sets, ex GST.
+Each set is one WQ-27 printed pop-up birthday card with a matching
+envelope. Minimum 250 packs. Orders must be in full packs.
+
+For your 500 packs we guarantee delivery in one shipment to your
+Melbourne warehouse on 18 November 2026. Tooling and delivery are
+included. No other charges apply.
+
+Leon
+Paper Kite Studio
+
+Simulated business correspondence | Fictional parties

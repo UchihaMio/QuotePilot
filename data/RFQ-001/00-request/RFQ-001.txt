@@ -1,0 +1,20 @@
+SOUTHBANK RURAL IMPORTS  /  FICTIONAL PURCHASING EXERCISE
+RFQ-001    07 September 2026    Procurement team
+
+Request for quotation | Walk-behind diesel tillers
+
+We are buying exactly 30 machines in one lot from a single supplier.
+Each unit must have a 10 HP diesel engine and one rotary attachment
+with a working width of at least 650 mm. If the standard attachment
+is narrower, please quote the upgrade cost per machine.
+
+Please confirm your minimum order, production time in calendar days
+from order confirmation and warranty coverage for the complete machine.
+Production must take no more than 35 calendar days. We require at least
+12 months of warranty on the complete machine. Quote FOB Ningbo, China.
+
+Internal evaluation note (exclude from supplier correspondence)
+Budget ceiling USD 15,000 for the 30 complete sets. Use a fixed planning
+rate of CNY 7.00 per USD 1.00. Compare only the requested FOB scope.
+No substitutions, split awards or additional stock without approval.
+Prefer the lowest total cost among fully compliant offers. Flag ties.

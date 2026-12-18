@@ -1,0 +1,20 @@
+From: Saltfern Print (Supplier A) <orders@saltfern.example>
+To: Wattle Quay Paper <buying@wattlequay.example>
+Date: 6 Oct 2026
+Subject: [RFQ-002] A-V1 | WQ-27 print run
+
+Hi Jamie,
+
+For the Moon Garden pop-up design WQ-27 we can do 12,000 sets at
+AUD 0.74 per set, including the matching envelope. Our minimum run is
+6,000 sets. There is a compulsory die setup charge of AUD 360 once per
+order, even if you supply artwork. All prices exclude GST.
+
+Standard delivery to your Melbourne warehouse is included. The whole
+run is booked to leave our plant on 16 November 2026. Standard freight
+normally takes three to five business days.
+
+Mira
+Saltfern Print
+
+Simulated business correspondence | Fictional parties

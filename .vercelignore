@@ -1,0 +1,6 @@
+.env*
+.neon
+archive
+docs
+*.log
+*.tsbuildinfo

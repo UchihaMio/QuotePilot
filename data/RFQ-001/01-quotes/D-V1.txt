@@ -1,0 +1,19 @@
+From: Driftwood Tools (Supplier D) <sales@driftwood.example>
+To: Southbank Rural Imports <buying@southbank.example>
+Date: 9 Sep 2026
+Subject: [RFQ-001] D-V1 | DT10 production slot
+
+Hi team,
+
+We can take the requested 30 units, which is also our minimum order.
+The DT10 is a 10 HP diesel walk-behind tiller. At USD 450 per machine
+FOB Ningbo, the package includes the 650 mm rotary attachment.
+
+We used to quote 30 days for this model. With the current factory backlog,
+production for this order will take 50 calendar days from confirmation.
+Our standard 12-month warranty covers the complete machine.
+
+Regards,
+Driftwood export team
+
+Fictional correspondence | Training use only

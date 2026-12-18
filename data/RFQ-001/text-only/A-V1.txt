@@ -1,0 +1,45 @@
+FIELDSTONE   /   EQUIPMENT
+SUPPLIER A    /    RFQ-001
+Commercial offer
+A-V1    /    08 September 2026    /    Prepared for Southbank Rural Imports
+FICTIONAL SUPPLIER    /    TRAINING USE ONLY
+01  /  02
+FS-10D    /    10 HP diesel power tiller
+Thank you for your enquiry. We can supply 30 machines on the following terms.
+01    /    BASE PACKAGE AND OPTION
+USD 390 per unit including the standard 500 mm rotary attachment.
+Upgrade to 650 mm for an additional USD 85 per unit.
+The upgrade replaces the standard attachment. Each machine ships with one attachment.
+Quantity offered
+30 units
+Minimum order
+30 units
+Delivery terms
+FOB Ningbo, China
+Production time
+30 calendar days from order confirmation
+Option availability
+The same production time applies to either width.
+Sales desk   /   Fieldstone Equipment
+sales@fieldstone.example    /    Please quote A-V1 when replying.
+
+FIELDSTONE   /   EQUIPMENT
+SUPPLIER A    /    RFQ-001
+Equipment sheet
+A-CAT    /    FS-10D    /    Rotary attachment options
+FICTIONAL SUPPLIER    /    TRAINING USE ONLY
+02  /  02
+Compatible with both 500 mm and 650 mm rotary attachments.
+Select one attachment for each power unit. See the commercial offer for the supplied width.
+500 mm
+650 mm
+Attachment widths shown for comparison. Illustrations are schematic.
+Product family
+Walk-behind tiller
+Power unit
+10 HP diesel
+Model
+FS-10D
+Attachment selection
+One per machine, interchangeable on FS-10D
+Technical enquiries   /   support@fieldstone.example

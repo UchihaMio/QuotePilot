@@ -1,0 +1,13 @@
+From: Fieldstone Equipment (Supplier A) <sales@fieldstone.example>
+To: Southbank Rural Imports <buying@southbank.example>
+Date: 11 Sep 2026
+Subject: [RFQ-001] Re: A-V1 | 650 mm option and warranty
+
+Dear team,
+
+We confirm a 12-month warranty for the complete machine. For your order of 30 units, we can reduce the upgrade charge for the 650 mm rotary attachment from USD 85 to USD 50 per unit. All other terms remain unchanged.
+
+Regards,
+Fieldstone sales
+
+Fictional correspondence | Training use only

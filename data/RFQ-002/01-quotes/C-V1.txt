@@ -1,0 +1,21 @@
+From: Blue Finch Press (Supplier C) <orders@blue.example>
+To: Wattle Quay Paper <buying@wattlequay.example>
+Date: 7 Oct 2026
+Subject: [RFQ-002] C-V1 | WQ-27 volume pricing
+
+Dear Jamie,
+
+We cannot accept a run of 12,000. The minimum for WQ-27 is 15,000 sets.
+Prices below are in AUD per printed pop-up card and matching envelope
+sold together as a set, excluding GST.
+
+15,000 to 29,999 sets      AUD 0.68
+30,000 sets and above     AUD 0.61
+
+For our minimum run we can guarantee one delivery to your Melbourne
+warehouse on 12 November 2026. Setup and delivery are included.
+
+Alex
+Blue Finch Press
+
+Simulated business correspondence | Fictional parties

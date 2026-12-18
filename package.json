@@ -1,0 +1,29 @@
+{
+  "name": "quotepilot",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test lib/domain/*.test.ts lib/client/*.test.ts",
+    "db:migrate": "node --env-file=.env.local --experimental-strip-types scripts/migrate.mjs",
+    "db:import-history": "node --env-file=.env.local --experimental-strip-types scripts/import-history.mjs"
+  },
+  "dependencies": {
+    "@neon/config": "^1.16.0",
+    "@neon/env": "^2.1.27",
+    "@neondatabase/serverless": "^1.2.2",
+    "next": "16.5.3",
+    "react": "19.2.5",
+    "react-dom": "19.2.5",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "24.12.2",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "typescript": "5.9.3"
+  }
+}

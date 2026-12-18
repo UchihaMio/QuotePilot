@@ -1,0 +1,14 @@
+From: Wattle Quay Paper <buying@wattlequay.example>
+To: Saltfern Print (Supplier A) <orders@saltfern.example>
+Date: 8 Oct 2026
+Subject: [RFQ-002] Re: A-V1 | WQ-27 delivery
+
+Hi Mira,
+
+Can you commit to delivery of all 12,000 WQ-27 sets to our Melbourne
+warehouse in one shipment by 20 November 2026? Please confirm the
+warehouse delivery date and any additional fee per order, ex GST.
+
+Jamie
+
+Simulated business correspondence | Fictional parties

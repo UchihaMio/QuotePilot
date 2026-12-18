@@ -1,0 +1,16 @@
+From: Saltfern Print (Supplier A) <orders@saltfern.example>
+To: Wattle Quay Paper <buying@wattlequay.example>
+Date: 9 Oct 2026
+Subject: [RFQ-002] Re: A-V1 | WQ-27 delivery
+
+Hi Jamie,
+
+We guarantee a single delivery of all 12,000 sets to your Melbourne
+warehouse on 20 November 2026 with priority freight. This adds AUD 240
+per order, ex GST, on top of our earlier offer. The standard service
+still has no guaranteed arrival date.
+
+All other terms remain unchanged.
+Mira
+
+Simulated business correspondence | Fictional parties

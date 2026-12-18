@@ -1,0 +1,15 @@
+{
+  "id": "RFQ-001",
+  "simulation": true,
+  "product": "10 HP diesel walk-behind tiller",
+  "quantity": 30,
+  "minimumRotaryWidthMm": 650,
+  "maxProductionCalendarDays": 35,
+  "minWholeMachineWarrantyMonths": 12,
+  "budgetMinor": 1500000,
+  "currency": "USD",
+  "cnyPerUsd": 7,
+  "terms": "FOB Ningbo",
+  "quantityPolicy": "exact",
+  "singleSupplier": true
+}

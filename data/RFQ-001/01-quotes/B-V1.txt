@@ -1,0 +1,19 @@
+From: Bracken Works (Supplier B) <sales@bracken.example>
+To: Southbank Rural Imports <buying@southbank.example>
+Date: 8 Sep 2026
+Subject: [RFQ-001] B-V1 | BW10 complete set
+
+Dear Procurement Team,
+
+We can offer 30 sets of our BW10 walk-behind tiller at USD 480 per set,
+FOB Ningbo. This is our minimum run of 30. The price includes the 10 HP
+diesel power unit and one 650 mm rotary attachment. There is no separate
+attachment charge.
+
+Production takes 25 calendar days from order confirmation. Our warranty
+covers the complete machine for 18 months, including the attachment.
+
+Best regards,
+Evan | Export sales
+
+Fictional correspondence | Training use only

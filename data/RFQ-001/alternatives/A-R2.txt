@@ -1,0 +1,13 @@
+From: Fieldstone Equipment (Supplier A) <sales@fieldstone.example>
+To: Southbank Rural Imports <buying@southbank.example>
+Date: 11 Sep 2026
+Subject: [RFQ-001] Re: A-V1 | 650 mm option and warranty
+
+Dear team,
+
+We confirm 12 months of warranty for the complete machine. Our earlier upgrade charge was incorrect. Please replace USD 85 with USD 90 per unit for the 650 mm option on all 30 machines. All other terms remain unchanged.
+
+Regards,
+Fieldstone sales
+
+Fictional correspondence | Training use only

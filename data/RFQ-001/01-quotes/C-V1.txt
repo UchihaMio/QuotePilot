@@ -1,0 +1,22 @@
+From: Cedarline Machinery (Supplier C) <sales@cedarline.example>
+To: Southbank Rural Imports <buying@southbank.example>
+Date: 9 Sep 2026
+Subject: [RFQ-001] C-V1 | CL-10 export price schedule
+
+Hello,
+
+Thanks for asking about a trial order of 30. Our factory requires a
+minimum of 50 sets per order and cannot make an exception for this run.
+
+CL-10 | 10 HP diesel walk-behind tiller with 650 mm rotary attachment
+50 to 99 sets    CNY 3,150 per complete set
+100+ sets        CNY 2,990 per complete set
+FOB Ningbo. Prices include the attachment.
+
+Allow 30 calendar days for production after order confirmation.
+The complete machine carries a 12-month warranty.
+
+Regards,
+Cedarline sales desk
+
+Fictional correspondence | Training use only
